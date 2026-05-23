@@ -13,7 +13,10 @@
      (js . t)
      (latex . t)
      (python . t)
-     (shell . t))))
+     (shell . t)
+     (dot . t))))
+
+(add-to-list 'org-src-lang-modes '("dot" . graphviz-dot))
 
 ;; Enlarge LaTeX preview.
 (plist-put org-format-latex-options :scale 1.5)
