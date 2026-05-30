@@ -3,7 +3,7 @@
 (require 'dired)
 
 (setq dired-auto-revert-buffer t        ; Keep Dired buffers up-to-date.
-      dired-listing-switches "-alh")    ; Output human-readable sizes.
+      dired-listing-switches "-lh")     ; Output human-readable sizes.
 
 ;; Auto-refresh Dired when file changes.
 (add-hook 'dired-mode-hook 'auto-revert-mode)
@@ -33,3 +33,9 @@ Optional prefix ARG says how many lines to move; default is one line."
 
 (define-key dired-mode-map (kbd "n") 'yet-dired-display-next)
 (define-key dired-mode-map (kbd "p") 'yet-dired-display-previous)
+
+
+(require 'ls-lisp)
+
+(setopt ls-lisp-use-insert-directory-program nil
+        ls-lisp-dirs-first t)

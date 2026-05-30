@@ -42,6 +42,7 @@ Includes numerous performance and usability improvements.
 - Display list of buffers to kill before killing project buffers.
 - Use ~yet-safe-local-variable-values~ to set ~safe-local-variable-values~.
 - Enable ~org-highlight-latex-and-related~.
+- Use =ls-lisp= in Dired: show directories first, timestamps format.
 
 *** Removed
 - Workarounds related to native Emacs shell and term modes.
