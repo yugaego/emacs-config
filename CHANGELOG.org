@@ -26,6 +26,7 @@ Includes numerous performance and usability improvements.
 - New optional constant ~yet-publishing-projects~ to automate loading
   project-specific org-mode publishing settings.
 - Package =graphviz-dot-mode=: edit files in DOT language (graph visualization).
+- In Org buffers, reveal the current point after ~goto-line~ call.
 
 *** Changed
 - Keybinding =C-c t s= now starts =vterm= instead of =ansi-term=.

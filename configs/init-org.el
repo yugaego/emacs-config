@@ -18,6 +18,14 @@
 
 (add-to-list 'org-src-lang-modes '("dot" . graphviz-dot))
 
+(defun yet-goto-line-org-reveal (&rest _)
+  "Reveal the current point in Org buffers after `goto-line'."
+  (when (derived-mode-p 'org-mode)
+    (org-reveal)
+    (recenter 3)))
+
+(advice-add 'goto-line :after #'yet-goto-line-org-reveal)
+
 ;; Enlarge LaTeX preview.
 (plist-put org-format-latex-options :scale 1.5)
 
