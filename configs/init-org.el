@@ -20,7 +20,8 @@
 
 (defun yet-goto-line-org-reveal (&rest _)
   "Reveal the current point in Org buffers after `goto-line'."
-  (when (derived-mode-p 'org-mode)
+  (when (and (derived-mode-p 'org-mode)
+             (org-fold-folded-p))
     (org-reveal)
     (recenter 3)))
 
