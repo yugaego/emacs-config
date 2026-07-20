@@ -22,8 +22,7 @@
   "Reveal the current point in Org buffers after `goto-line'."
   (when (and (derived-mode-p 'org-mode)
              (org-fold-folded-p))
-    (org-reveal)
-    (recenter 3)))
+    (org-fold-show-context 'minimal)))
 
 (advice-add 'goto-line :after #'yet-goto-line-org-reveal)
 
