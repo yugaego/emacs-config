@@ -55,3 +55,8 @@
   (display-fill-column-indicator-mode 1))
 
 (add-hook 'texinfo-mode-hook 'yet-texinfo-mode)
+
+
+;;; JSON
+
+(setopt json-ts-mode-indent-offset 4)

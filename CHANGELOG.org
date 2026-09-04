@@ -27,6 +27,7 @@ Includes numerous performance and usability improvements.
   project-specific org-mode publishing settings.
 - Package =graphviz-dot-mode=: edit files in DOT language (graph visualization).
 - In Org buffers, reveal the current point after ~goto-line~ call.
+- Set =json-ts-mode-indent-offset= to 4.
 
 *** Changed
 - Keybinding =C-c t s= now starts =vterm= instead of =ansi-term=.
