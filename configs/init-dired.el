@@ -3,7 +3,7 @@
 (require 'dired)
 
 (setq dired-auto-revert-buffer t        ; Keep Dired buffers up-to-date.
-      dired-listing-switches "-lh")     ; Output human-readable sizes.
+      dired-listing-switches "-lhA")
 
 ;; Auto-refresh Dired when file changes.
 (add-hook 'dired-mode-hook 'auto-revert-mode)
