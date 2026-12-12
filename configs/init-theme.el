@@ -111,10 +111,12 @@
                                 yet-auto-dark-themes)
                            `((,yet-theme-default-dark)
                              (,yet-theme-default-light))))
-(auto-dark-mode 1)
 
 (add-hook 'auto-dark-dark-mode-hook 'yet-theme-customize-misterioso)
 (add-hook 'auto-dark-light-mode-hook 'yet-theme-customize-adwaita)
+
+(auto-dark-mode 1)
+
 
 ;; Reset auto-dark state after desktop-save restores theme.
 ;; auto-dark-mode initializes first and records
